@@ -5,6 +5,7 @@ Welcome to the Accessible Web Design project's wiki! This wiki is designed to gu
 ## Getting Started
 
 - [**Beginner's Guide**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Getting-Started#getting-started-for-beginners): Learn how to install the required tools and libraries to get started with web development using React-ts if you have never coded before.
+- [**Advanced Guide**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Getting-Started#advanced-setup-for-experienced-developers): Basic walkthrough of required libraries and tools to get you started.
 
 ## Building Your Resume Website
 
