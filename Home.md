@@ -9,7 +9,7 @@ Welcome to the Accessible Web Design project's wiki! This wiki is designed to gu
 
 ## Building Your Resume Website
 
-- [**Creating Your React-ts Project**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#creating-your-react-ts-project): Step-by-step guide on initializing your project and setting up the basic structure.
+- [**Creating Your Personal Website**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#creating-your-personal-website): Step-by-step guide on launching your website using GitHub Pages.
 - [**Designing Your Resume Page**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#designing-your-resume-page): Explore how to structure and design your resume page for a clean and accessible layout.
 - [**Adding Content and Styling**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#adding-content-and-styling): Learn how to populate your resume website with relevant content and apply styles.
 
