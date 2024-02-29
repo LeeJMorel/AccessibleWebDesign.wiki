@@ -2,6 +2,7 @@
 
 - [Getting Started](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Getting-Started)
   - [Beginner's Guide](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Getting-Started#getting-started-for-beginners)
+  - [Advanced Guide](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Getting-Started#advanced-setup-for-experienced-developers)
 - [Building Your Resume Website](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website)
   - [Creating Your React-ts Project](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#creating-your-react-ts-project)
   - [Designing Your Resume Page](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#designing-your-resume-page)
