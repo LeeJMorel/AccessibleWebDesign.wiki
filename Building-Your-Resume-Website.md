@@ -1,5 +1,3 @@
-# Building Your Resume Website
-
 Congratulations on setting up your development environment! Now, let's dive into the exciting process of building your resume website. In this section, we'll cover everything from launching your website using the pre-installed `gh-pages` library to designing your resume page and adding content with styling.
 
 ## Launching Your Personal Website
