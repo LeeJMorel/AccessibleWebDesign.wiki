@@ -54,4 +54,6 @@ With your layout in place, let's add relevant content and apply styles to make y
 
 ## Congratulations!
 
-You've successfully launched your first website, designed a clean resume page, and added compelling content with styles. Your AccessibleWebDesign project is now ready to showcase your skills and experiences to the world.
+You've successfully launched your first website, designed a clean resume page, and added compelling content with styles. Your Accessible Web Design project is now ready to showcase your skills and experiences to the world.
+
+Continue exploring accessibility web design principles in the next section: [Understanding Accessibility Principles](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Accessibility-Web-Design#understanding-accessibility-principles).
