@@ -45,8 +45,9 @@ After installing, restart your machine to make sure everything updates correctly
 7. **Create a New Repository on GitHub:**
    - Open your web browser and go to [GitHub](https://github.com/).
    - Log in or create a new GitHub account.
-   - Click on the "+" sign in the top right corner and choose "New repository."
-   - Follow the instructions to create a new repository, but **do not initialize it with a README or anything else in it**.
+   - [create a new public repository](https://github.com/new) named username.github.io, where username is your username (or organization name) on GitHub.
+     - *If the first part of the repository doesn’t exactly match your username, it won’t work, so make sure to get it right.*
+     - **Do not initialize it with a README or anything else in it, this needs to be an empty repository.**.
 
 8. **Change Remote URL in VSCode:**
    - Go back to VSCode, open the Source Control view by clicking on the Source Control icon in the Activity Bar on the side of the window (or using `Ctrl+Shift+G`).
@@ -104,24 +105,48 @@ If you're already familiar with coding and have used tools like the terminal, in
 
 #### Step-by-Step Guide
 
-1. Clone the project:
+1. **Clone the Project:**
+   - Open your terminal or command prompt.
+   - Run the following command to clone the Accessible Web Design project:
+     `git clone https://github.com/LeeJMorel/AccessibleWebDesign.git`
 
- - `git clone https://github.com/LeeJMorel/AccessibleWebDesign.git`
+2. **Navigate to the Project:**
+   - Change into the project directory:
+     `cd AccessibleWebDesign`
 
-2. Navigate to the project:
+3. **Install Dependencies:**
+   - Install the project dependencies using npm:
+     `npm install`
 
- - `cd AccessibleWebDesign`
+4. **Initialize GitHub Pages Repository:**
+   - Create a new GitHub repository for your project on [GitHub](https://github.com/).
+     - Name the repository as `your-username.github.io` (replace `your-username` with your GitHub username).
+     - Do not initialize the repository with a README file or any other content.
+     - Click "Create repository."
+   - Note: If the first part of the repository doesn’t exactly match your username, it won’t work, so make sure to get it right.
 
-3. Install dependencies:
+5. **Change Remote Origin URL:**
+   - To launch your personal website, change the remote origin URL:
+     `git remote set-url origin https://github.com/your-username/your-repository.git`
 
- - `npm install`
+5. **Add Initial Commit:**
+   - Push the repository to the new origin:
+     ```
+     git add .
+     git commit -m "Initial commit"
+     git branch -M main
+     git push -u origin main
+     ```
 
-4. Run the project locally:
+6. **Run the Project Locally:**
+   - Deploy your website using npm:
+     `npm run deploy`
+   - Start the development server:
+     `npm run dev`
 
- - `npm run deploy`
- - `npm run dev`
+7. **Access Your New React-ts App:**
+   - Visit [http://localhost:3000](http://localhost:3000) in your web browser to view your new React-ts app.
 
-Access your new React-ts app at http://localhost:3000.
 
 #### Congratulations!
 You've successfully set up your development environment. In the next sections, we'll guide you through designing your resume page, adding content and styling, and exploring accessibility web design principles.
