@@ -4,19 +4,19 @@ Welcome to the Accessible Web Design project's wiki! This wiki is designed to gu
 
 ## Getting Started
 
-- [**Setting Up Your Development Environment**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Setting-Up-Your-Development-Environment): Learn how to install the required tools and libraries to get started with web development using React-ts.
+- [**Setting Up Your Development Environment**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Getting-Started#setting-up-your-development-environment): Learn how to install the required tools and libraries to get started with web development using React-ts.
 
 ## Building Your Resume Website
 
-- [**Creating Your React-ts Project**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Creating-Your-React-ts-Project): Step-by-step guide on initializing your project and setting up the basic structure.
-- [**Designing Your Resume Page**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Designing-Your-Resume-Page): Explore how to structure and design your resume page for a clean and accessible layout.
-- [**Adding Content and Styling**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Adding-Content-and-Styling): Learn how to populate your resume website with relevant content and apply styles.
+- [**Creating Your React-ts Project**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#creating-your-react-ts-project): Step-by-step guide on initializing your project and setting up the basic structure.
+- [**Designing Your Resume Page**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#designing-your-resume-page): Explore how to structure and design your resume page for a clean and accessible layout.
+- [**Adding Content and Styling**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Building-Your-Resume-Website#adding-content-and-styling): Learn how to populate your resume website with relevant content and apply styles.
 
 ## Accessibility Web Design
 
-- [**Understanding Accessibility Principles**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Understanding-Accessibility-Principles): Dive into the fundamentals of accessibility in web design and why it's crucial.
-- [**Implementing Accessible Features**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Implementing-Accessible-Features): Learn how to enhance your website's accessibility with practical implementations.
+- [**Understanding Accessibility Principles**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Accessibility-Web-Design#understanding-accessibility-principles): Dive into the fundamentals of accessibility in web design and why it's crucial.
+- [**Implementing Accessible Features**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Accessibility-Web-Design#implementing-accessible-features): Learn how to enhance your website's accessibility with practical implementations.
 
 ## Troubleshooting
 
-- [**Common Issues and Solutions**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Common-Issues-and-Solutions): Troubleshoot common problems you might encounter and find solutions.
+- [**Common Issues and Solutions**](https://github.com/LeeJMorel/AccessibleWebDesign/wiki/Troubleshooting#common-issues-and-solutions): Troubleshoot common problems you might encounter and find solutions.
