@@ -20,7 +20,3 @@ Welcome to the Accessible Web Design project's wiki! This wiki is designed to gu
 ## Troubleshooting
 
 - [**Common Issues and Solutions**](../../wiki/Common-Issues-and-Solutions): Troubleshoot common problems you might encounter and find solutions.
-
-## Contributing
-
-- [**How to Contribute to AccessibleWebDesign**](../../wiki/How-to-Contribute): Interested in contributing to this project? Find guidelines and instructions here.
